@@ -1,0 +1,41 @@
+{
+  "name": "voice-ai",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "verify:data": "node scripts/verify-company-data.mjs",
+    "verify:guardrail": "node scripts/verify-business-guardrail.mjs",
+    "verify:guardrail:live": "node scripts/verify-business-guardrail.mjs --live",
+    "verify:query": "node scripts/verify-dataset-query.mjs",
+    "verify:query:live": "node scripts/verify-dataset-query.mjs --live",
+    "verify:avatar": "node scripts/verify-liveavatar.mjs",
+    "verify:speech": "node scripts/verify-avatar-speech.mjs",
+    "verify:chat": "node scripts/verify-guarded-chat.mjs",
+    "verify:chat:live": "node scripts/verify-guarded-chat.mjs --live",
+    "preview": "vite preview",
+    "verify:voice-output": "node scripts/verify-voice-output.mjs",
+    "verify:reliability": "node scripts/verify-speech-reliability.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@heygen/liveavatar-web-sdk": "^0.0.20",
+    "@tailwindcss/vite": "^4.3.5",
+    "lucide-react": "^1.85.0",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
